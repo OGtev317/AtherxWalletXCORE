@@ -1,0 +1,19 @@
+{
+  "name": "athera-thirdweb-react-native",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "^2.1.0",
+    "react": "^19.0.0",
+    "react-native": "^0.79.0",
+    "thirdweb": "^5.0.0",
+    "viem": "^2.45.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.0.0"
+  }
+}

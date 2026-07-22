@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Athera rARX Bridge</title>
+  <script src="https://unpkg.com/thirdweb/dist/scripts/bridge-widget.js"></script>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0a0f14;
+      color: #fff;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      font-weight: 700;
+    }
+    p {
+      margin: 0 0 16px;
+      color: #b8c0cc;
+    }
+    #bridge-widget-container {
+      min-height: 720px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid #1f2a37;
+      background: #0f1720;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Buy AVAX, then Swap to rARX</h1>
+    <p>Powered by thirdweb Bridge on Avalanche C-Chain.</p>
+    <div id="bridge-widget-container"></div>
+  </main>
+
+  <script>
+    const container = document.querySelector("#bridge-widget-container");
+    BridgeWidget.render(container, {
+      clientId: "c8d62e4ec55216d4169ad674fdfc7847",
+      theme: "dark",
+      buy: {
+        chainId: 43114,
+        tokenAddress: "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE",
+        country: "US"
+      },
+      swap: {
+        prefill: {
+          buyToken: {
+            chainId: 43114,
+            tokenAddress: "0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE"
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

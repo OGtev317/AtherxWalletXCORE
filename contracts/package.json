@@ -1,0 +1,25 @@
+{
+  "name": "contracts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "node --test test/*.test.js",
+    "deploy:private-messenger": "hardhat run scripts/deploy-private-messenger.mjs --network athera",
+    "teleporter:recover": "node scripts/teleporter-recover-message.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "ethers": "^6.17.0",
+    "solc": "^0.8.35"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "^4.0.13",
+    "hardhat": "^3.9.0"
+  }
+}
